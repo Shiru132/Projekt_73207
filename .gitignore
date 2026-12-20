@@ -1,0 +1,21 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+
+# Local data and logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Generated documentation / archives
+*.pdf
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
